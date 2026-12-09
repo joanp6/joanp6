@@ -13,7 +13,6 @@ Antes pasé más de diez años en peluquería de alta gama, liderando equipos de
 ## Proyectos destacados
 
 - [**sitecheck**](https://github.com/joanp6/sitecheck): CLI en C#/.NET para auditar y vigilar webs de pequeños negocios.
-- [**Perez-Kombat**](https://github.com/joanp6/Perez-Kombat): progreso personal gamificado, con ASP.NET Core y React.
 - [**Filmer**](https://github.com/joanp6/Filmer): «Tinder de películas» en tiempo real sobre Cloudflare Workers.
 - [**talks**](https://github.com/joanp6/talks): mis charlas sobre IA y QA.
 
